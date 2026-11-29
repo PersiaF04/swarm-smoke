@@ -11,5 +11,6 @@
  * @returns {string} The original or truncated text.
  */
 export function truncate(text, max) {
-  throw new Error("not implemented");
+  if (text.length <= max) return text;
+  return text.slice(0, max - 1) + "…";
 }
