@@ -11,5 +11,5 @@
  * @returns {string} The text in title case, with whitespace unchanged.
  */
 export function titleCase(text) {
-  throw new Error('not implemented');
+  return text.replace(/\S+/g, (word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase());
 }
