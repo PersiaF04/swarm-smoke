@@ -10,5 +10,5 @@
  * @returns {number} The number of vowels in the text.
  */
 export function countVowels(text) {
-  throw new Error('not implemented');
+  return (text.match(/[aeiou]/gi) || []).length;
 }
