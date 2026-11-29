@@ -11,5 +11,9 @@
  * @returns {string} The slug (may be empty).
  */
 export function slugify(text) {
-  throw new Error("not implemented");
+  return text
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
 }
