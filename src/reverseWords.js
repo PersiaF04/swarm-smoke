@@ -12,5 +12,5 @@
  * @returns {string} The words in reverse order, separated by single spaces.
  */
 export function reverseWords(text) {
-  throw new Error('not implemented');
+  return text.trim().split(/\s+/).filter(Boolean).reverse().join(' ');
 }
