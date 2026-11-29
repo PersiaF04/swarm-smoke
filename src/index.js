@@ -5,3 +5,5 @@ export function capitalize(text) {
 
 export { slugify } from './slugify.js';
 export { truncate } from './truncate.js';
+export { reverseWords } from './reverseWords.js';
+export { countVowels } from './countVowels.js';
